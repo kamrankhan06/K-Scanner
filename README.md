@@ -1,31 +1,45 @@
-# K-Scanner 🛡️
-### Automated Reconnaissance Tool for Penetration Testing
+<h1 align="center">K-SCANNER 🔍</h1>
 
-**Developed by: Kamran Riaz** *Cyber Security Student | Ethical Hacker*
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Bash-green.svg" alt="Language">
+  <img src="https://img.shields.io/badge/Platform-Linux%20%7C%20Kali-orange.svg" alt="Platform">
+  <img src="https://img.shields.io/badge/Status-Active-brightgreen.svg" alt="Status">
+</p>
 
----
-
-## 📖 About The Project
-**K-Scanner** is a custom Bash script designed to automate the reconnaissance phase of penetration testing. Instead of running tools one by one, this script chains them together for a faster workflow.
-
-It performs:
-1.  **Network Mapping:** Uses `Nmap` to find open ports.
-2.  **Directory Brute-forcing:** Uses `Feroxbuster` to discover hidden paths.
-3.  **Vulnerability Scanning:** Uses `Nuclei` to detect misconfigurations and CVEs.
+<p align="center">
+  <b>An Automated Reconnaissance & Information Gathering Bash Script.</b>
+</p>
 
 ---
 
-## 🛠️ Tools Used
-* **Bash Scripting** (Automation Logic)
-* **Nmap** (Port Scanning)
-* **Feroxbuster** (Directory Busting)
-* **Nuclei** (Vulnerability Assessment)
+## ⚠️ Disclaimer
+**STRICTLY FOR EDUCATIONAL PURPOSES.** This script was developed as a university project to understand automated reconnaissance and OSINT methodologies. The developer assumes no liability and is not responsible for any misuse. Always obtain explicit permission before scanning any network or target.
 
 ---
 
-## 🚀 How to Use
+## ⚡ Core Features
+* **Automated Reconnaissance:** Streamlines the information-gathering phase of penetration testing.
+* **Lightweight & Fast:** Written entirely in Bash, ensuring quick execution without heavy dependencies.
+* **Modular Execution:** Runs multiple scanning techniques sequentially to compile comprehensive target data.
+* **Linux Optimized:** Designed specifically for Kali Linux and Ubuntu environments.
 
-### 1. Clone the Repository
+---
+
+## 🚀 Installation & Usage
+
+**1. Clone the repository:**
 ```bash
 git clone [https://github.com/kamrankhan06/K-Scanner.git](https://github.com/kamrankhan06/K-Scanner.git)
 cd K-Scanner
+2. Make the script executable:
+
+Bash
+chmod +x k-scanner.sh
+(Note: Replace k-scanner.sh with the actual filename of your script if it is different).
+
+3. Run the tool:
+
+Bash
+./k-scanner.sh
+👨‍💻 Author
+Developed by Kamran Riaz | Cyber Security Student & Ethical Hacker
