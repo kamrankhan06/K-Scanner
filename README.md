@@ -34,12 +34,12 @@ cd K-Scanner
 2. Make the script executable:
 
 Bash
-chmod +x k-scanner.sh
+chmod +x kscanner.sh
 (Note: Replace k-scanner.sh with the actual filename of your script if it is different).
 
 3. Run the tool:
 
 Bash
-./k-scanner.sh
+./kscanner.sh
 👨‍💻 Author
 Developed by Kamran Riaz | Cyber Security Student & Ethical Hacker
